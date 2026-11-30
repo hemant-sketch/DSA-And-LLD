@@ -1,4 +1,12 @@
+Steps-
+1. Take the current node.
+2. Visit every neighbour.
+3. Calculate:
+newDist = currDist + edgeWeight
+4. Compare it with the neighbour's existing distance.
+5. If newDist < dist[neighbor], update it and push the neighbour into the PriorityQueue.
 
+    
 import java.util.*;
 
 public class Main {
